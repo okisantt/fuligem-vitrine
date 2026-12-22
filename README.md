@@ -1,15 +1,17 @@
 <div align="center">
 
+<p>
 <a href="https://fuligem-rpg.pages.dev/"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="midia/inicio.webp">
 <img src="midia/previa.webp" width="100%" alt="Prévia do Fuligem: cenas do trailer, tela inicial, NPCs, ficha de personagem e mapa 3D da cidade">
 </picture></a>
+</p>
 
 # FULIGEM
 
 **RPG de interpretação por texto em uma cidade-catedral,<br>com NPCs que têm ficha, segredos e memória própria.**
 
-[**Visitar a cidade**](https://fuligem-rpg.pages.dev/) &nbsp;|&nbsp; [Trailer com som (51 s)](midia/trailer.mp4) &nbsp;|&nbsp; [Passeio pelo site (19 s)](midia/passeio.mp4) &nbsp;|&nbsp; [In English](#in-english)
+[**Visitar a cidade**](https://fuligem-rpg.pages.dev/) &nbsp;|&nbsp; [Trailer com som (51 s)](https://cdn.jsdelivr.net/gh/okisantt/fuligem-vitrine@main/midia/trailer.mp4) &nbsp;|&nbsp; [Passeio pelo site (19 s)](https://cdn.jsdelivr.net/gh/okisantt/fuligem-vitrine@main/midia/passeio.mp4) &nbsp;|&nbsp; [In English](#in-english)
 
 </div>
 
