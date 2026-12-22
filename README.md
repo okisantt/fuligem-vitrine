@@ -69,7 +69,7 @@ flowchart LR
     W --> L
 ```
 
-- **Um Worker só.** A API, as salas e o site do jogo cabem no mesmo deploy da Cloudflare, sem servidor para manter ligado. A vitrine de hoje é o mesmo site montado sem a parte que depende dele.
+- **Um Worker só.** A API, as salas e o site do jogo cabem no mesmo deploy da Cloudflare, sem servidor para manter ligado. A vitrine de hoje é o mesmo site, montado sem as partes que dependem da API.
 - **Uma sala, um Durable Object.** As mensagens entram pela API, com login, e a sala só repassa. Pelo WebSocket ninguém escreve, e a sala dorme quando ninguém fala.
 - **Mapa desenhado na hora.** Relevo, prédios, luzes e fumaça são geometria em Three.js, não um vídeo.
 - **O NPC segue a ficha.** Personalidade, segredos e limites ficam na ficha, e a memória guarda, em frases curtas, o que aconteceu com cada personagem.
