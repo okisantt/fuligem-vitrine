@@ -30,16 +30,16 @@
 <td colspan="2"><img src="midia/mapa.webp" alt="Mapa 3D de Vésper com os distritos e os covis marcados"><br><sub><b>Mapa de Vésper.</b> A cidade inteira em 3D no navegador. Dá para arrastar, girar e aproximar, e uma ronda automática voa de covil em covil.</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="midia/npcs.webp" alt="Carrossel de NPCs em painéis inclinados"><br><sub><b>NPCs.</b> Cada painel abre com o mouse e leva à ficha.</sub></td>
-<td width="50%"><img src="midia/ficha.webp" alt="Ficha do Barão Lucien Aldebrandt"><br><sub><b>Ficha.</b> Voz, frases, retratos por emoção e nível de ameaça.</sub></td>
+<td width="50%" valign="top"><img src="midia/npcs.webp" alt="Carrossel de NPCs em painéis inclinados"><br><sub><b>NPCs.</b> Cada painel abre com o mouse e leva à ficha.</sub></td>
+<td width="50%" valign="top"><img src="midia/ficha.webp" alt="Ficha do Barão Lucien Aldebrandt"><br><sub><b>Ficha.</b> Voz, frases, retratos por emoção e nível de ameaça.</sub></td>
 </tr>
 <tr>
-<td><img src="midia/cenarios.webp" alt="Página de cenários"><br><sub><b>Cenários.</b> Onde as conversas acontecem, cada um com as suas salas.</sub></td>
-<td><img src="midia/faccoes.webp" alt="Página de facções"><br><sub><b>Facções.</b> Quinze bandeiras, com cargos e prestígio.</sub></td>
+<td valign="top"><img src="midia/cenarios.webp" alt="Página de cenários"><br><sub><b>Cenários.</b> Onde as conversas acontecem, cada um com as suas salas.</sub></td>
+<td valign="top"><img src="midia/faccoes.webp" alt="Página de facções"><br><sub><b>Facções.</b> Quinze bandeiras, com cargos e prestígio.</sub></td>
 </tr>
 <tr>
-<td><img src="midia/sistema.webp" alt="Página do sistema de regras Ignição"><br><sub><b>Sistema Ignição.</b> As regras de mesa, com teste em 1d20.</sub></td>
-<td><img src="midia/historia.webp" alt="Página da história de Vésper"><br><sub><b>História.</b> O Monólito, a Nafta e a Fuligem.</sub></td>
+<td valign="top"><img src="midia/sistema.webp" alt="Página do sistema de regras Ignição"><br><sub><b>Sistema Ignição.</b> As regras de mesa, com teste em 1d20.</sub></td>
+<td valign="top"><img src="midia/historia.webp" alt="Página da história de Vésper"><br><sub><b>História.</b> O Monólito, a Nafta e a Fuligem.</sub></td>
 </tr>
 </table>
 
